@@ -17,4 +17,4 @@ GitHub → GitHub Actions → Docker → Amazon ECR → Amazon EC2
 - EC2 HTTP: 80
 
 ## Deployment
-Push code to the main branch to start the CI/CD pipeline.
+Push code to the main branch to start the CI/CD pipeline
